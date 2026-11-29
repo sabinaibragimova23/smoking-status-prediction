@@ -1,0 +1,26 @@
+gender
+hemoglobin
+height(cm)
+Gtp
+triglyceride
+waist(cm)
+HDL
+ALT
+weight(kg)
+serum creatinine
+BMI
+fasting blood sugar
+age
+relaxation
+tartar
+LDL
+systolic
+AST
+Cholesterol
+eyesight(left)
+dental caries
+pulse_pressure
+eyesight(right)
+Urine protein
+hearing(left)
+hearing(right)
