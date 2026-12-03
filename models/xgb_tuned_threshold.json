@@ -1,0 +1,12 @@
+{
+  "threshold": 0.5138991475105286,
+  "params": {
+    "subsample": 0.7,
+    "reg_lambda": 10,
+    "n_estimators": 500,
+    "min_child_weight": 10,
+    "max_depth": 4,
+    "learning_rate": 0.02,
+    "colsample_bytree": 1.0
+  }
+}
