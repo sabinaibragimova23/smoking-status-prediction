@@ -1,7 +1,5 @@
 # Smoking Status Prediction from Health Check Data
 
-Data Mining final project, Kazakh-British Technical University, 2026.
-
 We predict whether a person smokes using only routine health check data: blood tests, blood pressure, body measurements, eyesight, hearing and dental results. People often hide that they smoke, for example in insurance forms or work medical checks, while these measurements are collected anyway. A model like this could flag likely smokers for extra screening.
 
 **Task:** binary classification (`smoking`: 1 = smoker, 0 = non-smoker)
